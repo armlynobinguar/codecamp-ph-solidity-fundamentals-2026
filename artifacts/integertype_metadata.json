@@ -189,7 +189,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"6-Data Types/Integers.sol": "integertype"
+			"5-Data Types/Integers.sol": "integertype"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -197,18 +197,18 @@
 			"bytecodeHash": "ipfs"
 		},
 		"optimizer": {
-			"enabled": true,
+			"enabled": false,
 			"runs": 200
 		},
 		"remappings": []
 	},
 	"sources": {
-		"6-Data Types/Integers.sol": {
-			"keccak256": "0x968e70cf94d4932d8269319c408b3f687cd204842f4b87b5922e9f96fbe6cb60",
+		"5-Data Types/Integers.sol": {
+			"keccak256": "0x6d6fc05374627466a6c8bb2dec7c79ed38d32d9284e1087106cd8478ebbd458a",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://0dc3b2429d41a75e7443ab0d89cd10ff95f3d490e0fa5af186c6814f19176383",
-				"dweb:/ipfs/QmXYuRLT2pfsqHDvPM7dut4iQCkY9iCUTqX41qKA5SqeJY"
+				"bzz-raw://8a3b6b1b519071e7562d015e94cccd45985641cf6b86506736f8e51c41fff1b4",
+				"dweb:/ipfs/QmXFDbFYhERBRKYUTzSrBYnHt4AZVoqELt5km3Wp1RoqXW"
 			]
 		}
 	},

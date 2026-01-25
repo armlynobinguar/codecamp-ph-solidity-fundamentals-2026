@@ -129,7 +129,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"6-Data Types/Bool.sol": "booltype"
+			"5-Data Types/Bool.sol": "booltype"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -137,18 +137,18 @@
 			"bytecodeHash": "ipfs"
 		},
 		"optimizer": {
-			"enabled": true,
+			"enabled": false,
 			"runs": 200
 		},
 		"remappings": []
 	},
 	"sources": {
-		"6-Data Types/Bool.sol": {
-			"keccak256": "0x9230ab807b27c537cfedac85b448fca4bce7f0f02871e2a767f300f6d51d0aba",
+		"5-Data Types/Bool.sol": {
+			"keccak256": "0x0b5c29d21138195e8ea5709f77e22c66a187cf24fc536e76551c811a74a61ab6",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://743c1c367452b9ceca5f89fbc41024dbfa8b65c179cec99392884acc6c6268a1",
-				"dweb:/ipfs/QmdsqXiWwyp8bTTycFWhTjGWaznuPDARcdLQcdyF56zVCX"
+				"bzz-raw://dcd94f02714652f6c8f8c688b768e51acbc9ffba0c65ebd7bbfd6c66dd205564",
+				"dweb:/ipfs/Qme61xKP58XoffcAL6Vo3mgnVq3hqdeuYwCuDDa6ZLt3P1"
 			]
 		}
 	},

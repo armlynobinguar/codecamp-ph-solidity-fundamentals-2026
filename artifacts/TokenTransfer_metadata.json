@@ -74,7 +74,13 @@
 					}
 				],
 				"name": "transfer",
-				"outputs": [],
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
 				"stateMutability": "nonpayable",
 				"type": "function"
 			}
@@ -100,18 +106,18 @@
 			"bytecodeHash": "ipfs"
 		},
 		"optimizer": {
-			"enabled": true,
+			"enabled": false,
 			"runs": 200
 		},
 		"remappings": []
 	},
 	"sources": {
 		"15-Exercises/02_TokenTransfer.sol": {
-			"keccak256": "0xc890c62041090a3552b15bfd61c8d8054618a80727d8f5c31b2c00ebe721958d",
+			"keccak256": "0x8c63a46ce8915ebd97cdf01fc634214d78ec5276f61a7c1d128b2cbbb6fd8309",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://dc7ee1b4251e8bdea9911d95e3cebf09e72cb3c0d253b987b263e6741d39643d",
-				"dweb:/ipfs/QmVMce575duJ8VdXpUB1kPVVNntNkWLwsybk75uEDBJDEH"
+				"bzz-raw://2bc9d91815040f6d3e66ac4744d1857cc39da883dccc85e9bb9686f553cbc0ca",
+				"dweb:/ipfs/QmQq7NPR8WbFaz8dS3mftfh2pFG5H8YhDncg7vKp2srWj6"
 			]
 		}
 	},
