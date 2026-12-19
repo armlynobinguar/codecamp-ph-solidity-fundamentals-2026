@@ -1,4 +1,4 @@
-# Solidity Smart Contract Learning Repository
+# Solidity Smart Contract  Repository
 
 
 ## Highlights
